@@ -143,7 +143,7 @@ public class TSFormatter implements Formatter {
 
     @Override
     public boolean needsParserResult() {
-        return true; // just making sure services has an up to date copy of the source
+        return true; // just making sure the service has an up to date copy of the source
     }
 
     @Override

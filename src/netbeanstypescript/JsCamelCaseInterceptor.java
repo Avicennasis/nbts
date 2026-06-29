@@ -162,7 +162,7 @@ public class JsCamelCaseInterceptor implements CamelCaseInterceptor {
             return -1;
         }
         if (Character.isUpperCase(image.charAt(offsetInImage))) {
-            // if starting from a Uppercase char, first skip over follwing upper case chars
+            // if starting from a Uppercase char, first skip over following upper case chars
             for (int i = start; i < imageLength; i++) {
                 char charAtI = image.charAt(i);
                 if (!Character.isUpperCase(charAtI)) {
